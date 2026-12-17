@@ -8,7 +8,11 @@ Bản gốc: XDP Bass Engine của 徐大炮 xdper
 
 ## Tải bản mới nhất
 
-**v6.5.2.PRE.VN** — xem mục Releases của repo này, hoặc file APK trong thư mục `releases/`.
+### [⬇️ TẢI BUFF LOA XIAOMI v6.5.2.PRE.VN (APK)](https://github.com/Phi574/BuffLoaXiaomi/releases/download/v6.5.2.PRE.VN/BuffLoaXiaomi_v6.5.2.PRE.VN.apk)
+
+Bấm link trên để tải file APK trực tiếp.
+
+Xem tất cả các bản: [Releases](https://github.com/Phi574/BuffLoaXiaomi/releases)
 
 SHA-256: `78d5d5ddea666c0a277f5c8a52a6e69a58628b7e4a2205832d178c339d4ae219`
 
